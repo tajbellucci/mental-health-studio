@@ -478,3 +478,24 @@ footer.site{background:var(--ink);color:var(--muted-2);border-top:1px solid #3a3
 .proof-stats{display:flex;gap:20px;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:16px}
 .proof-stats div b{font-family:var(--font-display);font-size:1.4rem;color:var(--ink);display:block}
 .proof-stats div small{font-size:.76rem;color:var(--muted);font-weight:700}
+
+/* ---- mobile pass (2026-12-03): keep everything inside the phone width ---- */
+img,video,iframe{max-width:100%}
+.shot-ph{display:flex;align-items:center;justify-content:center;height:190px;padding:16px;text-align:center;font-weight:700;color:var(--muted);background:var(--paper-2);border-bottom:1px solid var(--line);word-break:break-word}
+@media(max-width:620px){
+  .wrap{padding:0 18px}
+  .nav{gap:10px}
+  .nav-phone{display:none}
+  .nav .btn-sm,.nav-right .btn-sm{padding:9px 12px;font-size:.84rem;white-space:nowrap}
+  .nav .btn-sm{white-space:nowrap}
+  .hero{padding:48px 0 56px}
+  .hero-grid{gap:36px}
+  .hero h1{font-size:2.15rem;line-height:1.12}
+  .hero .lead,.hero p{font-size:1rem}
+  .chip-a{left:0;top:-14px}
+  .chip-b{right:0;bottom:-14px}
+  .dash{padding:18px}
+  .dash-zone{padding-bottom:10px}
+  .port-grid{grid-template-columns:1fr}
+  .logo-row span{font-size:.85rem}
+}
