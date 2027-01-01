@@ -4,7 +4,7 @@
 
 - **Name: Mental Health Studio** (was Willowdesk). Checked 2026-07-12: no agency by this name in the niche; mentalhealthstudio.com/.co — .com TAKEN, **.co AVAILABLE**, mhstudio.io available. "Mental Health" alone rejected — generic, unbrandable.
 - **Multi-page site**: 24 pages — home, about, contact, portfolio, blog + 3 full articles, thanks, privacy/HIPAA/terms, 6 service pages, 6 who-we-serve pages. Shared assets/site.css + site.js.
-- **Form backend LIVE**: FormSubmit.co → pactofficialorg@gmail.com (index + contact). First real submission triggers a FormSubmit activation email — click it once, then submissions flow. Redirects to /thanks.html.
+- **Form backend LIVE**: FormSubmit.co → hello@verticalguild.com (index + contact). First real submission triggers a FormSubmit activation email — click it once, then submissions flow. Redirects to /thanks.html.
 - **Portfolio = real use cases** (per Taj 2026-07-12): six independent real practice sites analyzed as pattern examples (Cindy Shu Therapy, Wholeness Collective, Millennial Life Counseling, Lotus Therapy Group, Ikigai Integrative, Alexandria Art Therapy) — explicitly labeled "not our clients". Fictional demo builds removed.
 - Repo renamed: github.com/tajbellucci/mental-health-studio · live at tajbellucci.github.io/mental-health-studio/
 
